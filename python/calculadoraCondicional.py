@@ -19,6 +19,17 @@ while True:
           nun1 = input("ingrese el primer numero:")
           nun1 = int("nun1")
           nun2 = input("ingrese el segundo numero:")
-          nun2 = int("nun2")
-     elif opcion == "3" :
-          
+          nun2 = int("nun2")                       
+          print=("el resultado de la resta es :";nun1-nun2)
+     elif opcion ==  "3":   
+          print("¡gracias por usarme!")
+          break
+
+
+     else:  
+          print("opcion incorrecta com el tioal baño") 
+
+
+print:("======================================")
+print:("   hasta pronto bete rapido xd")
+print:("======================================")
